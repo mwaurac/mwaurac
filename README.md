@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/header.png" alt="Profile emblem" width="220" />
+</p>
+
 # Hi, I'm Mwaura Collins 👋
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=C&logoColor=white)
@@ -16,4 +20,4 @@ Here you'll find all my public repos with links.
 
 ## Contact
 
-- 💬 Twitter / X: [@loc_cmw](https://x.com/loc_cmw)  
+- 💬 Twitter / X: [@THEEmantissa](https://x.com/THEEmantissa)  
